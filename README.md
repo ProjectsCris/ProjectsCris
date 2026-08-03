@@ -5,35 +5,40 @@
 </p>
 
 <p align="center">
-  <a href="#focus">Focus</a>
+  <a href="#current-focus">Now</a>
   &nbsp;&middot;&nbsp;
-  <a href="#toolkit">Toolkit</a>
+  <a href="#tools-i-use">Tools</a>
   &nbsp;&middot;&nbsp;
-  <a href="#what-youll-find-here">Projects</a>
+  <a href="#how-i-work">Approach</a>
 </p>
 
-## Focus
-
-- Learning cybersecurity with a practical, defensive mindset.
-- Building useful web and back-end projects.
-- Interested in performance, automation, and understanding systems from first principles.
-
-## Toolkit
-
-`JavaScript` &nbsp; `Node.js` &nbsp; `Express.js` &nbsp; `MySQL` &nbsp; `Git`
-
-## What you'll find here
-
-- Small, well-documented projects with a clear purpose.
-- Web and back-end work built to be useful, not just to fill a repository list.
-- Security learning notes and experiments that are safe to share.
-
-## Principles
-
-- Understand the system before trying to optimise it.
-- Prefer clear code, reproducible steps, and honest documentation.
-- Never publish credentials, private data, flags, or work that should remain private.
-
-<p align="center">
-  <sub>Building, testing, improving.</sub>
+<p>
+  <strong>Builder · Systems thinker · Security-minded</strong>
 </p>
+
+I study cybersecurity and build web and back-end projects. I like to understand a system before I change it, then test whether the change actually improved anything.
+
+<p>
+  <a href="#current-focus">What I am working on</a>
+  &nbsp;|&nbsp;
+  <a href="https://github.com/ProjectsCris?tab=repositories">Repositories</a>
+</p>
+
+---
+
+### Tools I use
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,nodejs,express,mysql,git,github,robloxstudio&theme=dark&perline=7" alt="JavaScript, Node.js, Express, MySQL, Git, GitHub and Roblox Studio" />
+</p>
+
+### Current focus
+
+- Publishing a small portfolio of work that I can stand behind.
+- Learning defensive security through labs and practical systems.
+
+### How I work
+
+I prefer clear code and useful defaults. Before I optimise something, I want to know where the bottleneck is.
+
+<sub>Learning, building, and testing in public.</sub>
