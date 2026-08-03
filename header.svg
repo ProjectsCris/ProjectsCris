@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">ProjectsCris</title>
+  <desc id="desc">A dark technical profile header reading ProjectsCris, Systems, security and software.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8b949e" stroke-opacity=".09"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#background)"/>
+  <rect width="1200" height="260" fill="url(#grid)"/>
+  <path d="M0 212C164 183 257 262 435 219C622 174 759 151 1200 208V260H0Z" fill="#58a6ff" fill-opacity=".06"/>
+  <path d="M778 0C742 69 856 109 819 175C788 230 871 242 928 260" fill="none" stroke="#58a6ff" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M1005 0C969 69 1083 109 1046 175C1015 230 1098 242 1155 260" fill="none" stroke="#3fb950" stroke-opacity=".14" stroke-width="2"/>
+
+  <g transform="translate(72 76)" fill="none" stroke="url(#accent)" stroke-width="2">
+    <rect width="58" height="58" rx="12"/>
+    <path d="M18 18L8 29L18 40M40 18L50 29L40 40M33 14L25 44" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="162" y="109" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="37" font-weight="700" letter-spacing="1.2">PROJECTS_CRIS</text>
+  <text x="164" y="145" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing=".8">SYSTEMS  /  SECURITY  /  SOFTWARE</text>
+  <rect x="164" y="170" width="258" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="164" y="206" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">&gt;_ building with intent</text>
+</svg>
