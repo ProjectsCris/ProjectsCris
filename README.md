@@ -29,7 +29,7 @@ I study cybersecurity and build web and back-end projects. I like to understand 
 ### Tools I use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,nodejs,express,mysql,git,github,robloxstudio&theme=dark&perline=7" alt="JavaScript, Node.js, Express, MySQL, Git, GitHub and Roblox Studio" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,nodejs,express,mysql,git,github,docker,vscode,discord,robloxstudio&theme=dark&perline=7" alt="TypeScript, JavaScript, HTML5, CSS3, Node.js, Express, MySQL, Git, GitHub, Docker, VS Code, Discord and Roblox Studio" />
 </p>
 
 ### Current focus
